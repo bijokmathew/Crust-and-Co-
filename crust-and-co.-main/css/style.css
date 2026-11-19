@@ -10,14 +10,15 @@
 }
 
 /* Basic reset */
-* {
-    margin: 0;
-    padding: 0;
+*::before,
+*::after {
     box-sizing: border-box;
 }
 
 /* General website styling */
 body {
+    margin: 0;
+    padding: 0;
     font-family: 'Lato', sans-serif;
     background-color: var(--warm-cream);
     color: var(--dark-chocolate);
@@ -27,4 +28,85 @@ body {
 /* Headings */
 h1, h2, h3, h4 {
     font-family: 'Playfair Display', serif;
+}
+
+/* ================================= 
+             About page
+  ==================================*/
+
+.hero{
+    background-color: var(--dark-chocolate);
+    height: 550px;
+    color: var(--warm-cream);
+    align-content: center;
+    padding: 9%;
+}
+
+.hereo .container h6 {
+    color: var(--terracota);
+    font-weight: 700;
+}
+.hero .container h1{
+    font-size: 4rem;
+    font-weight: 800;
+}
+.hero .container p{
+    color: var(--caramel);
+}
+
+/*   our story */
+
+
+.story a{
+    text-decoration: none;
+    padding: 11px 18px;
+    border-radius: 6px;
+    color: var(--warm-cream);
+    background-color: var(--chestnut);
+}
+.story a i {
+    padding-left: 8px;
+}
+
+.story img{
+    width: 70%;
+    height: 360px;
+    border-radius: 14px;
+    border: 1px solid #e8d2b8;
+    box-shadow: 0 6px 18px rgba(70,40,25,0.12)
+}
+
+/*  Our Values   */
+
+.card {
+    width: 90%;
+    height: 95%;
+    padding-bottom: 6px;
+    background-color: var(--warm-cream);
+    border: 1px solid var(--caramel);
+    border-radius: 10px;
+    color: var(--terracota);
+    column-fill: auto;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card-body h4{
+    font-weight: 600;
+    color: var(--dark-chocolate);
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 12px rgba(0, 0, 0, 0.2);
+} 
+
+/* Process */
+
+.process img{
+    height: 360px;
+    width: 85%;
+    border-radius: 14px;
+    border: 1px solid #e8d2b8;
+    box-shadow: 0 6px 18px rgba(70,40,25,0.12)
 }
