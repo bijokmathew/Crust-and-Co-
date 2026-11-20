@@ -30,6 +30,62 @@ h1, h2, h3, h4 {
     font-family: 'Playfair Display', serif;
 }
 
+
+/* HEADER AND NAVIGATION */
+
+.site-header {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    min-height: 100px;
+    z-index: 10;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 10px 7%;
+
+    background-color: var(--warm-cream);
+    border-bottom: 1px solid var(--caramel);
+}
+
+/* LOGO ON THE LEFT */
+
+.logo {
+    position: absolute;
+    left: 7%;
+}
+
+.logo img {
+    width: 125px;
+    height: auto;
+    display: block;
+}
+
+/* CENTRED NAVIGATION */
+
+.main-nav {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 35px;
+}
+
+.main-nav a {
+    text-decoration: none;
+    color: var(--dark-chocolate);
+    font-size: 14px;
+    font-weight: 600;
+    transition: color 0.3s ease;
+}
+
+.main-nav a:hover {
+    color: var(--terracota);
+}
+
+
 /* ================================= 
              About page
   ==================================*/
@@ -56,6 +112,9 @@ h1, h2, h3, h4 {
 
 /*   our story */
 
+.story{
+    background-color: var(--warm-cream);
+}
 
 .story a{
     text-decoration: none;
@@ -77,6 +136,11 @@ h1, h2, h3, h4 {
 }
 
 /*  Our Values   */
+
+.value{
+    background-color: whitesmoke;
+    padding: 20px;
+}
 
 .card {
     width: 90%;
@@ -109,4 +173,20 @@ h1, h2, h3, h4 {
     border-radius: 14px;
     border: 1px solid #e8d2b8;
     box-shadow: 0 6px 18px rgba(70,40,25,0.12)
+}
+
+/* Footer */
+
+footer {
+    background-color: var(--dark-chocolate);
+    color: var(--warm-cream);
+    text-align: center;
+    padding: 30px 8%;
+}
+
+footer p {
+    font-size: 13px;
+    line-height: 1.8;
+    margin: 0 auto;
+    max-width: 900px;
 }
