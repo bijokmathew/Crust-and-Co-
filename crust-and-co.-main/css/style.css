@@ -38,8 +38,9 @@ h1, h2, h3, h4 {
     background-color: var(--dark-chocolate);
     height: 550px;
     color: var(--warm-cream);
-    align-content: center;
-    padding: 9%;
+    align-content:center; 
+    padding-top: 5%;
+    padding-left: 10%;
 }
 
 .hereo .container h6 {
@@ -64,6 +65,13 @@ h1, h2, h3, h4 {
     color: var(--warm-cream);
     background-color: var(--chestnut);
 }
+
+.story a:hover{
+    background-color: var(--terracota);
+    transform: translateY(-5px);
+    color: var(--dark-chocolate);
+}
+
 .story a i {
     padding-left: 8px;
 }
@@ -73,6 +81,7 @@ h1, h2, h3, h4 {
     height: 360px;
     border-radius: 14px;
     border: 1px solid #e8d2b8;
+    border: 1px solid var(--dark-chocolate);
     box-shadow: 0 6px 18px rgba(70,40,25,0.12)
 }
 
@@ -108,5 +117,6 @@ h1, h2, h3, h4 {
     width: 85%;
     border-radius: 14px;
     border: 1px solid #e8d2b8;
+    border: 1px solid var(--dark-chocolate);
     box-shadow: 0 6px 18px rgba(70,40,25,0.12)
 }
