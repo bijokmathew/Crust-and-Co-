@@ -1,20 +1,533 @@
 
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>Our Menu | Crust & Co.</title>
 
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
     <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
 
     <!-- Main Stylesheet -->
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="css/style.css">
 </head>
+
 <body>
 
+    <!-- HEADER AND NAVIGATION -->
+    <header class="site-header">
+
+        <div class="logo">
+            <a href="index.html">
+                <img src="images/TransparentLogo.png" alt="Crust & Co.">
+            </a>
+        </div>
+
+        <nav class="main-nav">
+            <a href="index.html">Home</a>
+            <a class="active" href="menu.html">Our Menu</a>
+            <a href="about.html">About Us</a>
+            <a href="order.html">Order Online</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+
+    </header>
+
+    <main>
+
+        <!-- MENU INTRODUCTION -->
+        <section class="menu-intro">
+            <!-- LEFT DOODLE -->
+<img src="doodles/doggy.png"
+     alt="Doggy"
+     class="menu-doodle menu-intro-left">
+
+<!-- RIGHT DOODLE -->
+<img src="doodles/flour.png"
+     alt="flour"
+     class="menu-doodle menu-intro-right">
+
+            <p class="section-subtitle">FRESH FROM OUR KITCHEN</p>
+
+            <h1>Our Menu</h1>
+
+            <p>
+                From slow-fermented sourdough to delicate pastries
+                and little sweet treats, discover something delicious
+                made fresh at Crust & Co.
+            </p>
+
+        </section>
+
+
+<!-- MENU SEARCH -->
+<section class="menu-search">
+    <input
+        type="search"
+        id="menuSearch"
+        placeholder="Search our menu..."
+        aria-label="Search menu products"
+    >
+
+    <p id="searchMessage" aria-live="polite"></p>
+
+    <button type="button" id="clearFilters" class="clear-filters-btn">
+        Clear Filters
+    </button>
+</section>
+
+ <!-- DIETARY FILTERS -->
+<div class="dietary-filters">
+    <p class="dietary-title">DIETARY PREFERENCES</p>
+
+    <button class="dietary-btn" data-diet="vegetarian">
+        Vegetarian
+    </button>
+
+    <button class="dietary-btn" data-diet="vegan">
+        Vegan
+    </button>
+
+    <button class="dietary-btn" data-diet="gluten-free">
+        Gluten-free
+    </button>
+
+    <button class="dietary-btn" data-diet="dairy-free">
+        Dairy-free
+    </button>
+</div>
+
+<!-- MENU FILTER BUTTONS -->
+ <section class="menu-filters">
+
+    <button class="filter-btn active" data-filter="all">All</button>
+    <button class="filter-btn" data-filter="bread">Breads</button>
+    <button class="filter-btn" data-filter="pastry">Pastries</button>
+    <button class="filter-btn" data-filter="sweet">Cakes & sweets</button>
+    <button class="filter-btn" data-filter="drink">Coffee & Drinks</button>
+    <button class="filter-btn" data-filter="tea">Tea & Hot Chocolate</button>
+
+ </section>
+
+
+
+<!-- ARTISAN BREADS SECTION -->
+<section class="menu-category" id="breads">
+    <img src="doodles/loaf.png"
+     alt="Bread"
+     class="menu-doodle bread-doodle">
+
+    <div class="category-heading">
+        <p class="section-subtitle">MADE FRESH DAILY</p>
+        <h2>Artisan Breads</h2>
+        <p>Slow-fermented, freshly baked and full of flavour.</p>
+    </div>
+
+    <div class="menu-grid">
+
+        <!-- FARMHOUSE BREAD -->
+        <article class="menu-card"
+                 data-category="bread"
+                 data-diet="vegetarian">
+
+            <img src="images/bread/traditional loaf.jpg"
+                 alt="Freshly baked artisan bread">
+
+            <div class="menu-card-content">
+                <span class="dietary-label vegetarian">Vegetarian</span>
+                <h3>Farmhouse Bread</h3>
+                <p>A traditional loaf with a golden crust and a soft centre.</p>
+                <p class="menu-price">€3.50</p>
+            </div>
+
+        </article>
+
+        <!-- TRADITIONAL SODA BREAD -->
+        <article class="menu-card"
+                 data-category="bread"
+                 data-diet="vegetarian">
+
+            <img src="images/bread/soda.jpg"
+                 alt="Traditional soda bread">
+
+            <div class="menu-card-content">
+                <span class="dietary-label vegetarian">Vegetarian</span>
+                <h3>Traditional Soda Bread</h3>
+                <p>A classic Irish favourite with a hearty texture and wholesome flavour.</p>
+                <p class="menu-price">€3.00</p>
+            </div>
+
+        </article>
+
+        <!-- ARTISAN SOURDOUGH -->
+        <article class="menu-card"
+                 data-category="bread"
+                 data-diet="vegan">
+
+            <img src="images/bread/Artisan Sourdough.jpg"
+                 alt="Fresh sourdough bread">
+
+            <div class="menu-card-content">
+                <span class="dietary-label vegan">Vegan</span>
+                <h3>Artisan Sourdough</h3>
+                <p>Slow-fermented with a crisp crust and a naturally tangy flavour.</p>
+                <p class="menu-price">€5.00</p>
+            </div>
+
+        </article>
+
+    </div>
+
+</section>
+
+
+<!-- FRESH PASTRIES SECTION -->
+<section class="menu-category" id="pastries">
+    <img src="doodles/yummy.png"
+     alt="YUMMY"
+     class="menu-doodle pastry-doodle">
+
+    <div class="category-heading">
+        <p class="section-subtitle">FRESH FROM THE OVEN</p>
+        <h2>Fresh Pastries</h2>
+        <p>Flaky, buttery and freshly baked every morning.</p>
+    </div>
+
+    <div class="menu-grid">
+
+        <!-- BUTTER CROISSANT -->
+        <article class="menu-card"
+                 data-category="pastry"
+                 data-diet="vegetarian">
+
+            <img src="images/pastries/Butter Croissant.jpg"
+                 alt="Fresh butter croissants">
+
+            <div class="menu-card-content">
+                <span class="dietary-label vegetarian">Vegetarian</span>
+                <h3>Butter Croissant</h3>
+                <p>Golden, flaky and buttery, baked to perfection.</p>
+                <p class="menu-price">€3.00</p>
+            </div>
+
+        </article>
+
+        <!-- PAIN AU CHOCOLAT -->
+        <article class="menu-card"
+                 data-category="pastry"
+                 data-diet="vegetarian">
+
+            <img src="images/pastries/Pain au Chocolat.jpg"
+                 alt="Fresh pain au chocolat">
+
+            <div class="menu-card-content">
+                <span class="dietary-label vegetarian">Vegetarian</span>
+                <h3>Pain au Chocolat</h3>
+                <p>Delicate buttery pastry filled with rich chocolate.</p>
+                <p class="menu-price">€3.50</p>
+            </div>
+
+        </article>
+
+        <!-- DANISH PASTRY -->
+        <article class="menu-card"
+                 data-category="pastry"
+                 data-diet="vegetarian">
+
+            <img src="images/pastries/Danish Pastry.jpg"
+                 alt="Fresh Danish pastry">
+
+            <div class="menu-card-content">
+                <span class="dietary-label vegetarian">Vegetarian</span>
+                <h3>Danish Pastry</h3>
+                <p>A delicate, golden pastry with a delicious sweet filling.</p>
+                <p class="menu-price">€3.80</p>
+            </div>
+
+        </article>
+
+    </div>
+
+</section>
+
+<!-- CAKES & SWEET TREATS SECTION -->
+<section class="menu-category" id="sweets">
+
+    <div class="category-heading">
+        <p class="section-subtitle">A LITTLE SOMETHING SWEET</p>
+        <h2>Cakes & Sweet Treats</h2>
+        <p>Freshly made treats for life's little moments.</p>
+    </div>
+
+    <div class="menu-grid">
+
+        <!-- CHOCOLATE BROWNIE -->
+        <article class="menu-card"
+                 data-category="sweet"
+                 data-diet="vegetarian">
+
+            <img src="images/bakery/brownies.jpg"
+                 alt="Rich chocolate brownies">
+
+            <div class="menu-card-content">
+                <span class="dietary-label vegetarian">Vegetarian</span>
+                <h3>Chocolate Brownie</h3>
+                <p>Rich, fudgy and full of delicious chocolate flavour.</p>
+                <p class="menu-price">€3.50</p>
+            </div>
+
+        </article>
+
+        <!-- CHOCOLATE CHIP COOKIE -->
+        <article class="menu-card"
+                 data-category="sweet"
+                 data-diet="vegetarian">
+
+            <img src="images/bakery/chip.jpg"
+                 alt="Fresh chocolate chip cookies">
+
+            <div class="menu-card-content">
+                <span class="dietary-label vegetarian">Vegetarian</span>
+                <h3>Chocolate Chip Cookie</h3>
+                <p>A golden homemade cookie filled with chocolate chips.</p>
+                <p class="menu-price">€2.80</p>
+            </div>
+
+        </article>
+
+        <!-- SLICE OF CAKE -->
+        <article class="menu-card"
+                 data-category="sweet"
+                 data-diet="vegetarian">
+
+            <img src="images/bakery/Slice of Cake.jpg"
+                 alt="Fresh slice of cake">
+
+            <div class="menu-card-content">
+                <span class="dietary-label vegetarian">Vegetarian</span>
+                <h3>Slice of Cake</h3>
+                <p>A deliciously soft slice of freshly prepared cake.</p>
+                <p class="menu-price">€4.00</p>
+            </div>
+
+        </article>
+
+    </div>
+
+</section>
+
+<!-- SPECIALITY BAKERY TREATS SECTION -->
+<section class="menu-category" id="gluten-free">
+
+    <div class="category-heading">
+        <p class="section-subtitle">A LITTLE SOMETHING DIFFERENT</p>
+        <h2>Speciality Bakery Treats</h2>
+        <p>Delicious alternatives, made with carefully selected ingredients.</p>
+    </div>
+
+    <div class="menu-grid">
+
+        <!-- GLUTEN-FREE ARTISAN LOAF -->
+        <article class="menu-card"
+                 data-category="gluten-free"
+                 data-diet="gluten-free">
+
+            <img src="images/bread/glueten free loaf.jpg"
+                 alt="Gluten-free artisan bread">
+
+            <div class="menu-card-content">
+                <span class="dietary-label gluten-free">Gluten-free</span>
+                <h3>Gluten-Free Artisan Loaf</h3>
+                <p>A rustic loaf made with a specially selected gluten-free flour blend.</p>
+                <p class="menu-price">€5.00</p>
+            </div>
+
+        </article>
+
+        <!-- GLUTEN-FREE CHOCOLATE BROWNIE -->
+        <article class="menu-card"
+                 data-category="gluten-free"
+                 data-diet="gluten-free">
+
+            <img src="images/bakery/glueten free brownie.jpg"
+                 alt="Gluten-free chocolate brownie">
+
+            <div class="menu-card-content">
+                <span class="dietary-label gluten-free">Gluten-free</span>
+                <h3>Gluten-Free Chocolate Brownie</h3>
+                <p>A rich, fudgy chocolate brownie made without wheat flour.</p>
+                <p class="menu-price">€3.80</p>
+            </div>
+
+        </article>
+
+    </div>
+
+</section>
+
+
+<!-- COFFEE & DRINKS SECTION -->
+<section class="featured-section menu-category">
+
+    <div class="category-heading">
+        <p class="section-subtitle">FRESHLY BREWED</p>
+        <h2>Coffee & Drinks</h2>
+        <p>Something lovely to sip, whatever the moment.</p>
+    </div>
+
+    <div class="featured-grid">
+
+        <!-- ESPRESSO -->
+        <div class="product-card" data-category="drink" data-diet="vegan dairy-free">
+            <img src="images/coffee/espresso.jpg" alt="Fresh espresso">
+            <div class="product-card-content">
+                <span class="dietary-label vegan">Vegan</span>
+                <h3>Espresso</h3>
+                <p>Rich, smooth and full of character.</p>
+                <p class="product-price">€2.50</p>
+            </div>
+        </div>
+
+        <!-- CAPPUCCINO -->
+        <div class="product-card" data-category="drink">
+            <img src="images/coffee/capputino.jpg" alt="Cappuccino">
+            <div class="product-card-content">
+                <h3>Cappuccino</h3>
+                <p>Perfectly balanced coffee topped with creamy milk foam.</p>
+                <p class="product-price">€3.50</p>
+            </div>
+        </div>
+
+        <!-- CAFE LATTE -->
+        <div class="product-card" data-category="drink">
+            <img src="images/coffee/latte.jpg" alt="Creamy latte">
+            <div class="product-card-content">
+                <h3>Café Latte</h3>
+                <p>Smooth espresso blended with steamed milk.</p>
+                <p class="product-price">€3.80</p>
+            </div>
+        </div>
+
+        <!-- COLD BREW -->
+        <div class="product-card" data-category="drink" data-diet="vegan dairy-free">
+            <img src="images/coffee/coldbrew.jpg" alt="Cold brew coffee">
+            <div class="product-card-content">
+                <span class="dietary-label vegan">Vegan</span>
+                <h3>Cold Brew</h3>
+                <p>Slow-steeped coffee served chilled and refreshing.</p>
+                <p class="product-price">€3.80</p>
+            </div>
+        </div>
+
+        <!-- MATCHA LATTE -->
+        <div class="product-card" data-category="drink">
+            <img src="images/coffee/matcha.jpg" alt="Matcha latte">
+            <div class="product-card-content">
+                <h3>Matcha Latte</h3>
+                <p>Delicate matcha blended with creamy milk.</p>
+                <p class="product-price">€4.00</p>
+            </div>
+        </div>
+
+    </div>
+    </section>
+
+
+<!-- TEA & HOT CHOCOLATE SECTION -->
+<section class="featured-section menu-category">
+
+    <div class="category-heading">
+        <p class="section-subtitle">A LITTLE MOMENT OF COMFORT</p>
+        <h2>Tea & Hot Chocolate</h2>
+        <p>Warm cups, comforting flavours and a little time for yourself.</p>
+    </div>
+
+    <div class="featured-grid">
+
+        <!-- CUP OF TEA -->
+        <div class="product-card" data-category="tea" data-diet="vegan dairy-free">
+            <img src="images/coffee/cup of tea.jpg" alt="Freshly brewed cup of tea">
+            <div class="product-card-content">
+                <span class="dietary-label vegan">Vegan</span>
+                <h3>Cup of Tea</h3>
+                <p>A comforting cup of freshly brewed tea.</p>
+                <p class="product-price">€2.50</p>
+            </div>
+        </div>
+
+        <!-- CHAMOMILE TEA -->
+        <div class="product-card" data-category="tea" data-diet="vegan dairy-free">
+            <img src="images/coffee/Chamomile.jpg" alt="Chamomile herbal tea">
+            <div class="product-card-content">
+                <span class="dietary-label vegan">Vegan</span>
+                <h3>Chamomile Tea</h3>
+                <p>A delicate and soothing herbal infusion.</p>
+                <p class="product-price">€3.00</p>
+            </div>
+        </div>
+
+        <!-- HOT CHOCOLATE -->
+        <div class="product-card" data-category="tea">
+            <img src="images/coffee/Hot Chocolate.jpg" alt="Rich hot chocolate">
+            <div class="product-card-content">
+                <h3>Hot Chocolate</h3>
+                <p>Rich, creamy and made for cosy moments.</p>
+                <p class="product-price">€3.80</p>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+    <!-- MILK OPTIONS -->
+    <div class="milk-options">
+        <h3>Make it your way</h3>
+        <p>Choose your preferred milk for our milk-based drinks:</p>
+        <p>Whole Milk · Skimmed Milk · Oat Milk · Almond Milk · Soya Milk</p>
+        <p class="milk-note">Alternative milk options may have an additional charge.</p>
+    </div>
+
+</section>
+
+</main>
+
+
+<!-- FOOTER -->
+<footer class="site-footer">
+
+    <div class="footer-content">
+
+        <div class="footer-brand">
+            <h2>Crust &amp; Co.</h2>
+            <p>Freshly baked, made with love.</p>
+        </div>
+
+        <div class="footer-links">
+            <h3>Explore</h3>
+            <a href="index.html">Home</a>
+            <a href="menu.html">Our Menu</a>
+            <a href="about.html">About Us</a>
+            <a href="order.html">Order Online</a>
+            <a href="contact.html">Contact</a>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+       <p> &copy; 2026 Crust & Co. All rights reserved.
+        A fictional company developed by Isabela Fagan
+        and Bijo Kuzhivila Mathew for educational purposes.
+    </p>
+</div>
+</footer>
+
+<script src="script.js"></script>
 </body>
 </html>
