@@ -12,6 +12,14 @@ desktop.ini
 *.tmp
 *.log
 
+# Files to ignore
+about_1.html
+New Text Document.css
+style - Copy.css
+
+# Folder to ignore
+ds1/
+
 # Archives and backups
 *.zip
 *.rar
