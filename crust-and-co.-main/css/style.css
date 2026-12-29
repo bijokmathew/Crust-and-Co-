@@ -4,11 +4,9 @@
    Designed by Isabela Fagan & Bijo Kuzhivila Mathew
    ========================================= */
 
-
 /* =========================================
    1. BRAND COLOURS AND GLOBAL STYLES
    ========================================= */
-
 :root {
     --dark-chocolate: #35190f;
     --chestnut: #713c29;
@@ -59,12 +57,9 @@ select:focus-visible {
     outline: 3px solid var(--terracota);
     outline-offset: 4px;
 }
-
-
 /* =========================================
    2. HEADER AND NAVIGATION
    ========================================= */
-
 .site-header {
     position: absolute;
     top: 0;
@@ -113,14 +108,11 @@ select:focus-visible {
     color: var(--terracota);
 }
 
-
 /* =========================================
    3. HOMEPAGE HERO
    ========================================= */
-
 .hero {
     min-height: 680px;
-
     background-image:
         linear-gradient(
             90deg,
@@ -129,11 +121,9 @@ select:focus-visible {
             rgba(53, 25, 15, 0.20) 100%
         ),
         url("../images/bakery/HERO.jpg");
-
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
-
     display: flex;
     align-items: center;
     padding: 120px 10% 80px;
@@ -179,12 +169,9 @@ select:focus-visible {
     background-color: var(--warm-cream);
     color: var(--dark-chocolate);
 }
-
-
 /* =========================================
    4. GENERAL SECTION STYLING
    ========================================= */
-
 .section-subtitle {
     color: var(--terracota);
     font-size: 12px;
@@ -192,12 +179,9 @@ select:focus-visible {
     letter-spacing: 3px;
     margin-bottom: 18px;
 }
-
-
 /* =========================================
    5. HOMEPAGE INTRODUCTION
    ========================================= */
-
 .intro-section {
     position: relative;
     background-color: var(--warm-cream);
@@ -232,12 +216,9 @@ select:focus-visible {
 .text-link:hover {
     color: var(--terracota);
 }
-
-
 /* =========================================
    6. FEATURED PRODUCTS
    ========================================= */
-
 .featured-section {
     background-color: #fffaf3;
     padding: 100px 8%;
@@ -326,12 +307,9 @@ select:focus-visible {
 .featured-button:hover {
     background-color: var(--terracota);
 }
-
-
 /* =========================================
    7. BAKERY STORY
    ========================================= */
-
 .story-section {
     display: grid;
     grid-template-columns: 1fr 1fr;
@@ -369,12 +347,9 @@ select:focus-visible {
     line-height: 1.9;
     margin-bottom: 25px;
 }
-
-
 /* =========================================
    8. HOMEPAGE CALL TO ACTION
    ========================================= */
-
 .home-cta {
     position: relative;
     overflow: hidden;
@@ -412,17 +387,13 @@ select:focus-visible {
     font-weight: 700;
     transition: background-color 0.3s ease, color 0.3s ease;
 }
-
 .cta-button:hover {
     background-color: var(--terracota);
     color: white;
 }
-
-
 /* =========================================
    9. MENU PAGE INTRODUCTION
    ========================================= */
-
 .menu-intro {
     position: relative;
     overflow: hidden;
@@ -444,12 +415,9 @@ select:focus-visible {
     font-size: 16px;
     line-height: 1.9;
 }
-
-
 /* =========================================
    10. MENU SEARCH
    ========================================= */
-
 .menu-search {
     background-color: var(--warm-cream);
     padding: 20px 8% 25px;
@@ -478,12 +446,9 @@ select:focus-visible {
     color: var(--chestnut);
     font-size: 13px;
 }
-
-
 /* =========================================
    11. CLEAR FILTERS BUTTON
    ========================================= */
-
 .clear-filters-btn {
     margin-top: 10px;
     padding: 9px 20px;
@@ -496,17 +461,13 @@ select:focus-visible {
     cursor: pointer;
     transition: all 0.3s ease;
 }
-
 .clear-filters-btn:hover {
     background-color: var(--chestnut);
     color: var(--warm-cream);
 }
-
-
 /* =========================================
    12. DIETARY FILTERS
    ========================================= */
-
 .dietary-filters {
     display: flex;
     justify-content: center;
@@ -545,12 +506,9 @@ select:focus-visible {
     border-color: var(--chestnut);
     color: var(--warm-cream);
 }
-
-
 /* =========================================
    13. MENU CATEGORY FILTERS
    ========================================= */
-
 .menu-filters {
     display: flex;
     justify-content: center;
@@ -578,12 +536,9 @@ select:focus-visible {
     color: var(--warm-cream);
     border-color: var(--dark-chocolate);
 }
-
-
 /* =========================================
    14. MENU CATEGORY SECTIONS
    ========================================= */
-
 .menu-category {
     position: relative;
     overflow: hidden;
@@ -645,12 +600,9 @@ select:focus-visible {
     font-weight: 700;
     margin-top: 12px;
 }
-
-
 /* =========================================
    15. DIETARY LABELS
    ========================================= */
-
 .dietary-label {
     display: inline-block;
     padding: 5px 12px;
@@ -677,12 +629,9 @@ select:focus-visible {
     background-color: #f2e5d0;
     color: #713c29;
 }
-
-
 /* =========================================
    16. MILK OPTIONS
    ========================================= */
-
 .milk-options {
     max-width: 750px;
     margin: 55px auto 0;
@@ -709,11 +658,9 @@ select:focus-visible {
     margin-top: 8px;
 }
 
-
 /* =========================================
    17. FOOTER
    ========================================= */
-
 .site-footer {
     background-color: var(--dark-chocolate);
     color: var(--warm-cream);
@@ -783,12 +730,9 @@ select:focus-visible {
     font-size: 12px;
     color: var(--caramel);
 }
-
-
 /* =========================================
    18. DECORATIVE DOODLES
    ========================================= */
-
 /* Homepage doodles */
 
 .home-doodle {
@@ -870,12 +814,9 @@ select:focus-visible {
     position: relative;
     z-index: 1;
 }
-
-
 /* =========================================
    19. ORDER ONLINE PAGE
    ========================================= */
-
 .order-hero {
     position: relative;
     overflow: hidden;
@@ -1001,12 +942,9 @@ select:focus-visible {
     font-family: 'Lato', sans-serif;
     font-size: 15px;
 }
-
-
 /* =========================================
    20. ORDER FORM
    ========================================= */
-
 .order-details {
     position: relative;
     overflow: hidden;
@@ -1063,8 +1001,6 @@ select:focus-visible {
 .form-group textarea {
     resize: vertical;
 }
-
-
 /* =========================================
    21. ORDER SUMMARY
    ========================================= */
@@ -1125,12 +1061,9 @@ select:focus-visible {
 .place-order-button:hover {
     background-color: var(--terracota);
 }
-
-
 /* =========================================
    22. ORDER PAGE DECORATIVE DOODLES
    ========================================= */
-
 .order-doodle {
     position: absolute;
     width: 260px;
@@ -1177,12 +1110,9 @@ select:focus-visible {
     position: relative;
     z-index: 1;
 }
-
-
 /* =========================================
    23. TABLET RESPONSIVE DESIGN
    ========================================= */
-
 @media (max-width: 900px) {
 
     .featured-grid,
@@ -1210,16 +1140,12 @@ select:focus-visible {
     }
 
 }
-
-
 /* =========================================
    24. MOBILE RESPONSIVE DESIGN
    ========================================= */
-
 @media (max-width: 600px) {
 
     /* Navigation */
-
     .site-header {
         position: relative;
         flex-direction: column;
@@ -1244,8 +1170,6 @@ select:focus-visible {
     .main-nav a {
         font-size: 13px;
     }
-
-
     /* Homepage hero */
 
     .hero {
@@ -1261,8 +1185,6 @@ select:focus-visible {
     .hero-description {
         font-size: 15px;
     }
-
-
     /* Homepage sections */
 
     .intro-section {
@@ -1304,8 +1226,6 @@ select:focus-visible {
     .home-cta {
         padding: 65px 20px;
     }
-
-
     /* Menu introduction */
 
     .menu-intro {
@@ -1322,8 +1242,6 @@ select:focus-visible {
     .menu-search {
         padding: 20px 6% 25px;
     }
-
-
     /* Dietary filters */
 
     .dietary-filters {
@@ -1335,8 +1253,6 @@ select:focus-visible {
         padding: 9px 14px;
         font-size: 12px;
     }
-
-
     /* Category filters */
 
     .menu-filters {
@@ -1348,8 +1264,6 @@ select:focus-visible {
         padding: 10px 14px;
         font-size: 13px;
     }
-
-
     /* Menu products */
 
     .menu-category {
@@ -1373,8 +1287,6 @@ select:focus-visible {
     .milk-options {
         padding: 25px 10px;
     }
-
-
     /* Decorative doodles */
 
     .home-doodle,
@@ -1387,8 +1299,6 @@ select:focus-visible {
         width: 85px;
         opacity: 0.4;
     }
-
-
     /* Footer */
 
     .site-footer {
@@ -1404,8 +1314,6 @@ select:focus-visible {
         text-align: center;
         line-height: 1.8;
     }
-
-
     /* Order page */
 
     .order-hero {
@@ -1457,11 +1365,9 @@ select:focus-visible {
 .menu-category.filtered-out {
     display: none !important;
 }
-
 /* =========================================
    ORDER ONLINE PAGE - CRUST & CO.
 ========================================= */
-
 /* ORDER HERO */
 
 .order-hero {
@@ -1508,8 +1414,6 @@ select:focus-visible {
 .order-hero-button:hover {
     background-color: var(--terracota);
 }
-
-
 /* ORDER PAGE DOODLES */
 
 .order-hero,
@@ -1559,8 +1463,6 @@ select:focus-visible {
     right: 2%;
     bottom: 8%;
 }
-
-
 /* CATERING PRODUCTS */
 
 .order-products {
@@ -1673,8 +1575,6 @@ select:focus-visible {
     display: inline-block;
     margin-top: 2px;
 }
-
-
 /* ORDER DETAILS AND FORM */
 
 .order-details {
@@ -1768,8 +1668,6 @@ select:focus-visible {
     border-color: var(--chestnut);
     box-shadow: 0 0 0 3px rgba(113, 60, 41, 0.12);
 }
-
-
 /* ORDER SUMMARY */
 
 .order-summary {
@@ -1867,10 +1765,7 @@ select:focus-visible {
 .success-message {
     color: #405b3a;
 }
-
-
 /* TABLET */
-
 @media (max-width: 900px) {
 
     .order-product-grid {
@@ -1893,10 +1788,7 @@ select:focus-visible {
         padding: 75px 6%;
     }
 }
-
-
 /* MOBILE */
-
 @media (max-width: 600px) {
 
     .order-hero {
@@ -1972,17 +1864,15 @@ select:focus-visible {
         font-size: 22px;
     }
     @media (max-width: 600px) {
-    .intro-section .intro-left,
-    .intro-section .intro-right {
-        display: none !important;
+        .intro-section .intro-left,
+        .intro-section .intro-right {
+            display: none !important;
+        }
     }
 }
-}
-
 /* =========================================
    BOOTSTRAP RESPONSIVE NAVIGATION
    ========================================= */
-
 .site-header {
     display: block;
     padding: 10px 7%;
@@ -2048,7 +1938,6 @@ select:focus-visible {
     width: 24px;
     height: 24px;
 }
-
 /* TABLET AND MOBILE */
 
 @media (max-width: 991px) {
@@ -2097,7 +1986,6 @@ select:focus-visible {
     }
 
 }
-
 /* =========================================
    ORDER PAGE - CURRENT CATERING LAYOUT
 ========================================= */
@@ -2240,14 +2128,9 @@ select:focus-visible {
         height: 220px;
     }
 }
-
-/* bijo */
-
-
 /* =================================
              About page
   ==================================*/
-
 .hero-title{
     background-color: var(--dark-chocolate);
     min-height: 680px;
@@ -2271,33 +2154,22 @@ select:focus-visible {
     background-position:center;
     background-repeat: no-repeat;
 }
-
-
 .hero-content {
     max-width: 100%;
-
 }
-
 .hero-title .hero-content h6 {
     color: var(--terracota);
     font-weight: 600;
     word-spacing: 2px;
 }
-
 .hero-title .hero-content h1 {
     font-size: 4rem;
     font-weight: 800;
 }
-
 .hero-title .hero-content p {
     color: var(--caramel);
 }
-
-
-
 /*   our story */
-
-
 .story a {
     text-decoration: none;
     padding: 11px 18px;
@@ -2305,17 +2177,14 @@ select:focus-visible {
     color: var(--warm-cream);
     background-color: var(--chestnut);
 }
-
 .story a:hover {
     background-color: var(--warm-cream);
     transform: translateY(-5px);
     color: var(--dark-chocolate);
 }
-
 .story a i {
     padding-left: 8px;
 }
-
 .story img {
     width: 80%;
     height: 370px;
@@ -2324,9 +2193,7 @@ select:focus-visible {
     border: 1px solid var(--dark-chocolate);
     box-shadow: 0 6px 18px rgba(70, 40, 25, 0.12)
 }
-
 /*  Our Values   */
-
 .card {
     width: 90%;
     height: 95%;
@@ -2339,19 +2206,15 @@ select:focus-visible {
     box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
     transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
-
 .card-body h4 {
     font-weight: 600;
     color: var(--dark-chocolate);
 }
-
 .card:hover {
     transform: translateY(-5px);
     box-shadow: 0 8px 12px rgba(0, 0, 0, 0.2);
 }
-
 /* Process */
-
 .process img {
     height: 360px;
     width: 85%;
@@ -2360,28 +2223,22 @@ select:focus-visible {
     border: 1px solid var(--dark-chocolate);
     box-shadow: 0 6px 18px rgba(70, 40, 25, 0.12)
 }
-
 /* =================================
              contact page
   ==================================*/
-
 /* contact*/
 .hero-contact {
     background-image:
-
         linear-gradient(to right,
             rgba(53, 25, 15, 0.97) 45%,
             rgba(53, 25, 15, 0.83) 55%,
             rgba(53, 25, 15, 0.70) 75%,
             rgba(53, 25, 15, 0.15) 80%),
         url("../images/contact/shelf.jpg");
-
     background-size: cover;
     background-position: right center;
     background-repeat: no-repeat;
 }
-
-
 .contact .card {
     width: 98%;
     height: 95%;
@@ -2393,18 +2250,14 @@ select:focus-visible {
     box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
     transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
-
 /** contact form **/
-
 .contact-form {
     min-height: fit-content;
 }
-
 .contact-form input,
 textarea {
     color: var(--dark-chocolate);
 }
-
 .contact-form img {
     min-width: 443px;
     min-height: 820px;
@@ -2412,7 +2265,6 @@ textarea {
     box-shadow: 0 6px 18px rgba(70, 40, 25, 0.12);
     transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
-
 .form-ctrl {
     align-content: center;
     background-color: whitesmoke;
@@ -2421,7 +2273,6 @@ textarea {
     box-shadow: 0 6px 18px rgba(70, 40, 25, 0.12);
     transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
-
 .form-group input,
 textarea {
     padding: 6px;
@@ -2429,7 +2280,6 @@ textarea {
     border: 1px solid var(--chestnut);
     background-color: whitesmoke;
 }
-
 .submit-btn {
     margin: 7px 0;
     width: 30%;
@@ -2439,34 +2289,27 @@ textarea {
     color: #ffffff;
     font-weight: 700;
 }
-
 .error {
     border: 1px solid #C62828;
 }
-
 .error-msg {
     color: #b42318;
     min-height: 18px;
     font-size: 0.8rem;
     margin-top: 4px;
 }
-
-
 .submit-btn:hover {
     background-color: var(--terracota);
     transform: translateY(-5px);
     color: var(--dark-chocolate);
 }
-
 /*============================================
        For Small Screen
 ==============================================*/
 @media (max-width: 1020px) {
-
     .contact-form {
         max-height: 70%;
     }
-
     .contact-form img {
         width: 100%;
         height: 420px;
