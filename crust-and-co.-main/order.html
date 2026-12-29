@@ -1,0 +1,461 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Order Online | Crust & Co.</title>
+    <meta name="description" content="Explore catering options from Crust & Co. for celebrations, office lunches and special occasions.">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Bootstrap 5.3.3 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Main Stylesheet -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- HEADER AND NAVIGATION -->
+    <header class="site-header">
+        <nav class="navbar navbar-expand-lg crust-navbar" aria-label="Main navigation">
+            <div class="container-fluid px-3 px-lg-5">
+
+                <a class="navbar-brand logo" href="index.html">
+                    <img src="images/TransparentLogo.png" alt="Crust & Co.">
+                </a>
+
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#crustMainNav" aria-controls="crustMainNav"
+                    aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="crustMainNav">
+                    <ul class="navbar-nav mx-auto">
+                        <li class="nav-item">
+                            <a class="nav-link" href="index.html">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="menu.html">Our Menu</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="about.html">About Us</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="order.html">Order Online</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="contact.html">Contact</a>
+                        </li>
+                    </ul>
+                </div>
+
+            </div>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- ORDER HERO -->
+        <section class="hero order-hero">
+
+            <div class="hero-content">
+
+                <p class="hero-subtitle">SOMETHING DELICIOUS</p>
+
+                <h1>Freshly baked,<br>ready for you.</h1>
+
+                <p class="hero-description">
+                    Choose your favourites and let us prepare
+                    something delicious for your next gathering.
+                </p>
+
+                <a href="#catering-options" class="hero-button">
+                    Start your enquiry
+                </a>
+
+            </div>
+
+        </section>
+
+        <!-- CATERING INTRODUCTION -->
+        <section class="order-intro">
+
+            <p class="section-subtitle">MADE WITH LOVE</p>
+
+            <h2>Our Catering Selection</h2>
+
+            <p>
+                Something delicious for every gathering and occasion.
+                Explore our catering favourites below.
+            </p>
+
+        </section>
+
+        <!-- CATERING OPTIONS -->
+        <section class="catering-section" id="catering-options">
+
+            <div class="catering-grid">
+
+                <!-- CELEBRATION CAKES -->
+                <article class="catering-card">
+
+                    <img
+                        src="images/bakery/cake.jpg"
+                        alt="Beautiful celebration cake"
+                    >
+
+                    <div class="catering-card-content">
+
+                        <p class="section-subtitle">FOR SPECIAL OCCASIONS</p>
+
+                        <h3>Celebration Cakes</h3>
+
+                        <p>
+                            Beautifully made cakes for birthdays,
+                            celebrations and special occasions.
+                        </p>
+
+                        <button
+                            type="button"
+                            class="catering-select-btn"
+                            data-option="cakes"
+                        >
+                            Select this option
+                        </button>
+
+                        <a href="#catering-form" class="text-link">Enquire now</a>
+
+                    </div>
+
+                </article>
+
+                <!-- SANDWICH PLATTERS -->
+                <article class="catering-card">
+
+                    <img
+                        src="images/savoury/SANDWICH.jpg"
+                        alt="Freshly prepared sandwich platter"
+                    >
+
+                    <div class="catering-card-content">
+
+                        <p class="section-subtitle">PERFECT FOR SHARING</p>
+
+                        <h3>Sandwich Platters</h3>
+
+                        <p>
+                            A selection of freshly prepared sandwiches,
+                            perfect for gatherings and office lunches.
+                        </p>
+
+                        <button
+                            type="button"
+                            class="catering-select-btn"
+                            data-option="sandwiches"
+                        >
+                            Select this option
+                        </button>
+
+                        <a href="#catering-form" class="text-link">Enquire now</a>
+
+                    </div>
+
+                </article>
+
+                <!-- FOCACCIA AND SAVOURY PLATTERS -->
+                <article class="catering-card">
+
+                    <img
+                        src="images/savoury/FOCACCIA.jpg"
+                        alt="Fresh focaccia and savoury platter"
+                    >
+
+                    <div class="catering-card-content">
+
+                        <p class="section-subtitle">FRESH FROM THE OVEN</p>
+
+                        <h3>Focaccia &amp; Savoury Platters</h3>
+
+                        <p>
+                            Freshly baked focaccia and delicious
+                            savoury bites made for sharing.
+                        </p>
+
+                        <button
+                            type="button"
+                            class="catering-select-btn"
+                            data-option="focaccia"
+                        >
+                            Select this option
+                        </button>
+
+                        <a href="#catering-form" class="text-link">Enquire now</a>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- CATERING ENQUIRY FORM -->
+        <section class="order-form-section" id="catering-form">
+
+            <div class="container py-5">
+
+                <div class="text-center mb-5">
+
+                    <p class="section-subtitle">ALMOST THERE</p>
+
+                    <h2>Tell us about your event</h2>
+
+                    <p>
+                        Share a few details and we'll get back to you
+                        with a catering quote.
+                    </p>
+
+                </div>
+
+                <div class="row justify-content-center g-4">
+
+                    <!-- FORM -->
+                    <div class="col-12 col-lg-7">
+
+                        <form id="catering-form-element" novalidate>
+
+                            <fieldset class="mb-4">
+
+                                <legend>Your details</legend>
+
+                                <p>Let us know how to get in touch with you.</p>
+
+                                <div class="mb-3">
+
+                                    <label for="customer-name" class="form-label">
+                                        Full name *
+                                    </label>
+
+                                    <input
+                                        type="text"
+                                        id="customer-name"
+                                        name="customerName"
+                                        class="form-control"
+                                        required
+                                    >
+                                    <small class="error-msg"></small>
+                                </div>
+
+                                <div class="">
+
+                                    <label for="customer-email" class="form-label">
+                                        Email address *
+                                    </label>
+
+                                    <input
+                                        type="email"
+                                        id="customer-email"
+                                        name="customerEmail"
+                                        class="form-control"
+                                        required
+                                    >
+                                    <small class="error-msg"></small>
+                                </div>
+
+                            </fieldset>
+
+                            <fieldset class="mb-4">
+
+                                <legend>Event information</legend>
+
+                                <p>Tell us a little about your occasion.</p>
+
+                                <div class="mb-3">
+
+                                    <label for="event-type" class="form-label">
+                                        Type of event *
+                                    </label>
+
+                                    <select
+                                        id="event-type"
+                                        name="eventType"
+                                        class="form-select"
+                                        required
+                                    >
+                                        <option value="">Select an event</option>
+                                        <option value="Birthday">Birthday</option>
+                                        <option value="Office catering">Office catering</option>
+                                        <option value="Celebration">Celebration</option>
+                                        <option value="Other">Other</option>
+                                    </select>
+                                    <small class="error-msg"></small>
+                                </div>
+
+                                <div class="mb-3">
+
+                                    <label for="guest-number" class="form-label">
+                                        Number of guests *
+                                    </label>
+
+                                    <input
+                                        type="number"
+                                        id="guest-number"
+                                        name="guestNumber"
+                                        class="form-control"
+                                        min="1"
+                                        required
+                                    >
+                                    <small class="error-msg"></small>
+                                </div>
+
+                                <div class="mb-3">
+
+                                    <label for="event-date" class="form-label">
+                                        Event date
+                                    </label>
+
+                                    <input
+                                        type="date"
+                                        id="event-date"
+                                        name="eventDate"
+                                        class="form-control"
+                                    >
+                                    <small class="error-msg"></small>
+                                </div>
+
+                                <div class="mb-3">
+
+                                    <label for="event-location" class="form-label">
+                                        Event location
+                                    </label>
+
+                                    <input
+                                        type="text"
+                                        id="event-location"
+                                        name="eventLocation"
+                                        class="form-control"
+                                    >
+                                    <small class="error-msg"></small>
+                                </div>
+
+                                <div class="mb-3">
+
+                                    <label for="additional-info" class="form-label">
+                                        Additional information
+                                    </label>
+
+                                    <textarea
+                                        id="additional-info"
+                                        name="additionalInfo"
+                                        class="form-control"
+                                        rows="4"
+                                    ></textarea>
+                                    <small class="error-msg"></small>
+                                </div>
+
+                            </fieldset>
+
+                            <button type="submit" class="submit-btn">
+                                Send Catering Enquiry
+                            </button>
+
+                            <p class="form-text mt-3">* Required fields</p>
+
+                            <p id="catering-success" role="status" hidden>
+                                Thank you! Your catering enquiry has been prepared.
+                            </p>
+
+                        </form>
+
+                    </div>
+
+                    <!-- ESTIMATE -->
+                    <div class="col-12 col-lg-5">
+
+                        <div class="catering-estimate">
+
+                            <p class="section-subtitle">YOUR SELECTION</p>
+
+                            <h3>Your catering estimate</h3>
+
+                            <p class="selected-option-msg error-msg" role="status" hidden>
+                                Select your catering options to calculate
+                                an estimated price.
+                            </p>
+
+                            <div id="selected-options">
+                                <p>No options selected yet.</p>
+                            </div>
+
+                            <div class="estimate-total">
+
+                                <p>Estimated total</p>
+
+                                <h2 id="estimated-total">€0.00</h2>
+
+                            </div>
+
+                            <p class="estimate-note">
+                                Final prices will be confirmed by our bakery team.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+
+        <div class="footer-content">
+
+            <div class="footer-brand">
+                <h2>Crust &amp; Co.</h2>
+                <p>Freshly baked, made with love.</p>
+            </div>
+
+            <div class="footer-links">
+                <h3>Explore</h3>
+                <a href="index.html">Home</a>
+                <a href="menu.html">Our Menu</a>
+                <a href="about.html">About Us</a>
+                <a href="order.html" aria-current="page">Order Online</a>
+                <a href="contact.html">Contact</a>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>
+                &copy; 2026 Crust &amp; Co. All rights reserved.
+                A fictional company developed by Isabela Fagan
+                and Bijo Kuzhivila Mathew for educational purposes.
+            </p>
+        </div>
+
+    </footer>
+
+    <!-- Bootstrap JavaScript -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Order JavaScript -->
+    <script src="js/script.js" defer></script>
+
+</body>
+</html>
