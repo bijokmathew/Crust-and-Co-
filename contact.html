@@ -5,7 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Contact Us | Crust & Co. | Artisan Bakery & Café</title>
-    <meta name="description" content="Get in touch, Contact Crust & Co. Bakery and Café for enquiries, feedback, bakery information and customer support. We'd love to hear from you.">
+    <meta name="description" content="Contact Crust & Co. Bakery and Café for enquiries, feedback, bakery information and customer support. We'd love to hear from you.">
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -19,6 +19,9 @@
 </head>
 <body>
     <!-- HEADER AND NAVIGATION -->
+     <a class="skip-link" href="#main-content">
+        Skip to main content
+    </a>
     <header class="site-header">
         <nav class="navbar navbar-expand-lg crust-navbar" aria-label="Main navigation">
             <div class="container-fluid px-3 px-lg-5">
@@ -52,7 +55,7 @@
             </div>
         </nav>
     </header>
-    <main>
+    <main id="main-content">
         <!-- CONTACT HERO -->
         <section class="hero-title hero-contact">
             <div class="hero-content text-md-center text-start me-1 me-md-0">
@@ -68,12 +71,14 @@
         <section class="contact">
             <div class="container py-5">
                 <div class="row text-center py-4">
-                    <p class="section-subtitle">GET IN TOUCH</p>
-                    <h2>There's always time for a <br> hello</h2>
-                    <p class="py-3">
-                        Whether you are planning a visit or have a question
-                        about our bakes, we would be delighted to hear from you.
-                    </p>
+                    <div class="col-12">
+                        <p class="section-subtitle">GET IN TOUCH</p>
+                        <h2>There's always time for a <br> hello</h2>
+                        <p class="py-3">
+                            Whether you are planning a visit or have a question
+                            about our bakes, we would be delighted to hear from you.
+                        </p>
+                    </div>
                 </div>
                 <div class="row justify-content-center g-4">
                     <!-- ADDRESS -->
@@ -120,14 +125,16 @@
             <div class="container my-0 my-lg-5 py-2 py-lg-5 ">
                 <div class="row justify-content-center align-items-center g-4 g-lg-5 px-0">
                     <!-- FORM CONTENT -->
-                    <div class="col-11 col-lg-6 form-ctrl p-5 p-lg-4">
+                    <div class="col-11 col-lg-6 form-ctrl">
                         <div class="row mb-4">
-                            <p>SEND MESSAGE</p>
-                            <h2>How can we help?</h2>
-                            <p>
-                                Complete the form below and we will be happy
-                                to hear from you.
-                            </p>
+                            <div class="col-12">
+                                <p>SEND MESSAGE</p>
+                                <h2>How can we help?</h2>
+                                <p>
+                                    Complete the form below and we will be happy
+                                    to hear from you.
+                                </p>
+                            </div>
                         </div>
                         <form id="contact-form" novalidate>
                             <!-- NAME AND EMAIL -->
@@ -229,6 +236,8 @@
                             class="rounded contact-form-image"
                             src="images/contact/exterior.jpg"
                             alt="Exterior of the Crust & Co. bakery"
+                            loading="lazy"
+                            decoding="async"
                         >
                     </div>
                 </div>
@@ -242,14 +251,14 @@
                 <h2>Crust & Co.</h2>
                 <p>Freshly baked, made with love.</p>
             </div>
-            <div class="footer-links">
+            <nav class="footer-links" aria-label="Footer navigation">
                 <h3>Explore</h3>
                 <a href="index.html">Home</a>
                 <a href="menu.html">Our Menu</a>
                 <a href="about.html">About Us</a>
                 <a href="order.html">Order Online</a>
                 <a href="contact.html" aria-current="page">Contact</a>
-            </div>
+            </nav>
         </div>
         <div class="footer-bottom">
             <p>

@@ -244,9 +244,11 @@ document.addEventListener("DOMContentLoaded", function () {
                 isValid = false
             }
             if(phoneNumber.value.trim()!==""){
+                // Remove spaces, brackets and hyphens
+                const cleanedPhone = phoneNumber.value.replace(/[\s()-]/g, "");
                 // validation pattern (/^\+?\d{7,15}$/) for phone number taken from the website stackoverflow
                 let mobileRegex = /^\+?\d{10,15}$/;
-                if( !(mobileRegex.test(phoneNumber.value.trim())) ){
+                if( !(mobileRegex.test(cleanedPhone)) ){
                     showErrorMsg(phoneNumber,".form-group","Please Enter a valid phone number with 10 to 15 digits.")
                     isValid = false;
                 }
