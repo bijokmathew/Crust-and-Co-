@@ -5,7 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Contact Us | Crust & Co. | Artisan Bakery & Café</title>
-    <meta name="description" content="Get in touch with Crust & Co. for questions, feedback and bakery enquiries.">
+    <meta name="description" content="Get in touch, Contact Crust & Co. Bakery and Café for enquiries, feedback, bakery information and customer support. We'd love to hear from you.">
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -68,8 +68,8 @@
         <section class="contact">
             <div class="container py-5">
                 <div class="row text-center py-4">
-                    <h6>GET IN TOUCH</h6>
-                    <h1>There's always time for a <br> hello</h1>
+                    <p class="section-subtitle">GET IN TOUCH</p>
+                    <h2>There's always time for a <br> hello</h2>
                     <p class="py-3">
                         Whether you are planning a visit or have a question
                         about our bakes, we would be delighted to hear from you.
@@ -83,7 +83,7 @@
                                 <i class="fa-solid fa-location-dot" aria-hidden="true"></i>
                             </p>
                             <div class="card-body p-0">
-                                <h4 class="card-title">Visit us</h4>
+                                <h3 class="card-title">Visit us</h3>
                                 <p class="card-text">Main Street, Dublin.</p>
                             </div>
                         </div>
@@ -95,7 +95,7 @@
                                 <i class="fa-solid fa-phone" aria-hidden="true"></i>
                             </p>
                             <div class="card-body p-0">
-                                <h4 class="card-title">Call us</h4>
+                                <h3 class="card-title">Call us</h3>
                                 <p class="card-text">0404-1023456</p>
                             </div>
                         </div>
@@ -107,7 +107,7 @@
                                 <i class="fa-solid fa-envelope" aria-hidden="true"></i>
                             </p>
                             <div class="card-body p-0">
-                                <h4 class="card-title">Email us</h4>
+                                <h3 class="card-title">Email us</h3>
                                 <p class="card-text">info@crustandco.example</p>
                             </div>
                         </div>
@@ -123,7 +123,7 @@
                     <div class="col-11 col-lg-6 form-ctrl p-5 p-lg-4">
                         <div class="row mb-4">
                             <p>SEND MESSAGE</p>
-                            <h1>How can we help?</h1>
+                            <h2>How can we help?</h2>
                             <p>
                                 Complete the form below and we will be happy
                                 to hear from you.
@@ -142,8 +142,9 @@
                                             autocomplete="name"
                                             required
                                             placeholder="Enter full name"
+                                            aria-describedby="fullname-error"
                                         >
-                                        <small class="error-msg"></small>
+                                        <small id="fullname-error" class="error-msg"></small>
                                     </div>
                                 </div>
                                 <div class="col-12 col-md-6">
@@ -156,8 +157,9 @@
                                             autocomplete="email"
                                             required
                                             placeholder="Enter email"
+                                            aria-describedby="email-error"
                                         >
-                                        <small class="error-msg"></small>
+                                        <small id="email-error" class="error-msg"></small>
                                     </div>
                                 </div>
                             </div>
@@ -172,8 +174,9 @@
                                             name="phonenumber"
                                             autocomplete="tel"
                                             placeholder="+353 83 546 79"
+                                            aria-describedby="phone-error"
                                         >
-                                        <small class="error-msg"></small>
+                                        <small id="phone-error" class="error-msg"></small>
                                     </div>
                                 </div>
                                 <div class="col-12 col-md-6">
@@ -185,8 +188,9 @@
                                             name="subject"
                                             required
                                             placeholder="Enter subject"
+                                            aria-describedby="subject-error"
                                         >
-                                        <small class="error-msg"></small>
+                                        <small id="subject-error" class="error-msg"></small>
                                     </div>
                                 </div>
                             </div>
@@ -200,8 +204,9 @@
                                             name="msg"
                                             rows="5"
                                             placeholder="Tell us how we can help"
+                                            aria-describedby="message-error"
                                         ></textarea>
-                                        <small class="error-msg"></small>
+                                        <small id="message-error" class="error-msg"></small>
                                     </div>
                                 </div>
                             </div>
@@ -219,7 +224,7 @@
                         </form>
                     </div>
                     <!-- CONTACT IMAGE -->
-                    <div class="col-12 col-lg-6 mt-lg-4">
+                    <div class="col-12 col-lg-5 mt-lg-5">
                         <img
                             class="rounded contact-form-image"
                             src="images/contact/exterior.jpg"
