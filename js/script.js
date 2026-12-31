@@ -243,19 +243,23 @@ document.addEventListener("DOMContentLoaded", function () {
                 showErrorMsg(email,".form-group","Please enter a valid email address");
                 isValid = false
             }
-            // validation pattern (/^\+?\d{7,15}$/) for phone number taken from the website stackoverflow
-            let mobileRegex = /^\+?\d{10,15}$/;
-            if( !(mobileRegex.test(phoneNumber.value.trim())) ){
-                showErrorMsg(phoneNumber,".form-group","Please Enter a valid phone number with 10 to 15 digits.")
-                isValid = false;
+            if(phoneNumber.value.trim()!==""){
+                // validation pattern (/^\+?\d{7,15}$/) for phone number taken from the website stackoverflow
+                let mobileRegex = /^\+?\d{10,15}$/;
+                if( !(mobileRegex.test(phoneNumber.value.trim())) ){
+                    showErrorMsg(phoneNumber,".form-group","Please Enter a valid phone number with 10 to 15 digits.")
+                    isValid = false;
+                }
             }
             if(subject.value.trim().length<4){
                 isValid=false;
                 showErrorMsg(subject,".form-group","Please Enter at least 4 charactors")
             }
-            if(textArea.value.trim().length<7){
-                isValid=false;
-                showErrorMsg(textArea,".form-group","Please Enter at least 7 charactors");
+            if(textArea.value.trim()!==""){
+                if(textArea.value.trim().length<7){
+                    isValid=false;
+                    showErrorMsg(textArea,".form-group","Please Enter at least 7 charactors");
+                }
             }
             // if validation fails, move to the first field with an error
             if (!isValid) {
@@ -288,7 +292,6 @@ document.addEventListener("DOMContentLoaded", function () {
     //reset function
     function resetError(field, selector){
         // find the formgroup in order to find the error-msg
-         console.log("BIjo" +field)
         let formGroup = field.closest(selector); 
         if(formGroup !=null){
             let errorMsg = formGroup.querySelector('.error-msg');
@@ -299,9 +302,7 @@ document.addEventListener("DOMContentLoaded", function () {
     }
     function showErrorMsg(field,selector,msg){    
         let formGroup = field.closest(selector)
-        console.log("BIjo show "+formGroup)
         if(formGroup !=null){
-             console.log("BIjo show "+msg + field)
             let errorMsg = formGroup.querySelector('.error-msg');
             field.setAttribute("aria-invalid", "true");
             field.classList.add('error');
@@ -374,7 +375,6 @@ document.addEventListener("DOMContentLoaded", function () {
         });
     });
     function orderEstimate(event){
-        console.log("Bijo orderEstimate")
         event.preventDefault();
         const fullName = document.getElementById("customer-name");
         const email = document.getElementById("customer-email");
