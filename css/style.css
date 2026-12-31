@@ -2151,7 +2151,7 @@ select:focus-visible {
             rgba(53, 25, 15, 0.15) 80%),
         url("../images/about/bakery_interior.jpg");
     background-size: cover;
-    background-position:center;
+    background-position:right center;
     background-repeat: no-repeat;
 }
 .hero-content {
@@ -2163,7 +2163,7 @@ select:focus-visible {
     word-spacing: 2px;
 }
 .hero-title .hero-content h1 {
-    font-size: 4rem;
+    font-size: clamp(42px, 5vw, 68px);
     font-weight: 800;
 }
 .hero-title .hero-content p {
@@ -2260,7 +2260,7 @@ textarea {
 }
 .contact-form img {
     min-width: 443px;
-    min-height: 820px;
+    height: 820px;
     border: 1px solid var(--dark-chocolate);
     box-shadow: 0 6px 18px rgba(70, 40, 25, 0.12);
     transition: transform 0.3s ease, box-shadow 0.3s ease;
@@ -2282,12 +2282,12 @@ textarea {
 }
 .submit-btn {
     margin: 7px 0;
-    width: 30%;
+    width: auto;
     padding: 10px;
     border-radius: 8px;
     background-color: var(--chestnut);
     color: #ffffff;
-    font-weight: 700;
+    
 }
 .error {
     border: 1px solid #C62828;
@@ -2311,8 +2311,73 @@ textarea {
         max-height: 70%;
     }
     .contact-form img {
-        width: 100%;
+        display: block;
+        width: 99%;
         height: 420px;
+        min-width: 0;
+        min-height: 0;
+        object-fit: cover;
+        object-position: center;
+        border: 1px solid var(--dark-chocolate);
+        box-shadow: 0 6px 18px rgba(70, 40, 25, 0.12);
+    }
+}
+@media (max-width: 600px) {
+    /*  About hero  */
+    .hero-title {
+        min-height: 580px;
+        padding: 100px 7% 60px;
+        justify-content: center;
+        text-align: center;
+    }
+    .hero-about {
+        background-image:
+            linear-gradient(
+                rgba(53, 25, 15, 0.82),
+                rgba(53, 25, 15, 0.82)
+            ),
+            url("../images/about/bakery_interior.jpg");
+
         background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+    }
+    .hero-title .hero-content h6 {
+        color: #e6b978;
+        margin-bottom: 18px;
+    }
+    .hero-title .hero-content h1 {
+        color: var(--warm-cream);
+        font-size: clamp(36px, 9vw, 46px);
+        line-height: 1.2;
+        margin-bottom: 22px;
+    }
+    /*  Contact hero  */
+    .hero-contact {
+        background-image:
+            linear-gradient(
+                rgba(53, 25, 15, 0.82),
+                rgba(53, 25, 15, 0.82)
+            ),
+            url("../images/contact/shelf.jpg");
+
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+    }
+    .hero-contact h1 {
+        color: var(--warm-cream);
+        text-shadow: 2px 3px 8px rgba(0, 0, 0, 0.5);
+    }
+    .hero-contact h2,
+    .hero-contact h3 {
+        color: var(--warm-cream);
+    }
+    .hero-contact p {
+        color: #f5e9d9;
+        text-shadow: 1px 2px 5px rgba(0, 0, 0, 0.5);
+    }
+    .hero-contact h6 {
+        color: #e6b978;
     }
 }
