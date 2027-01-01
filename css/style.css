@@ -2131,19 +2131,6 @@ select:focus-visible {
 /* =================================
              About page
   ==================================*/
-.skip-link {
-    position: absolute;
-    top: -50px;
-    left: 10px;
-    z-index: 2000;
-    padding: 10px 15px;
-    background-color: var(--dark-chocolate);
-    color: var(--warm-cream);
-}
-
-.skip-link:focus {
-    top: 10px;
-}
 .hero-title{
     background-color: var(--dark-chocolate);
     min-height: 680px;
@@ -2154,7 +2141,6 @@ select:focus-visible {
     padding-left: 10%;
     display: flex;
 }
-
 .hero-about {
     background-image: 
         linear-gradient(to right,
@@ -2204,6 +2190,7 @@ select:focus-visible {
 .story img {
     width: 80%;
     height: 370px;
+    object-fit: cover;
     border-radius: 14px;
     border: 1px solid #e8d2b8;
     border: 1px solid var(--dark-chocolate);
