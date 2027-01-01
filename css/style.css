@@ -2162,7 +2162,7 @@ select:focus-visible {
             rgba(53, 25, 15, 0.83) 55%,
             rgba(53, 25, 15, 0.70) 75%,
             rgba(53, 25, 15, 0.15) 80%),
-        url("../images/about/bakery_interior.jpg");
+        url("../images/about/bakery_interior.webp");
     background-size: cover;
     background-position:right center;
     background-repeat: no-repeat;
@@ -2209,9 +2209,16 @@ select:focus-visible {
     border: 1px solid var(--dark-chocolate);
     box-shadow: 0 6px 18px rgba(70, 40, 25, 0.12)
 }
+
+
+.submit-btn a:hover {
+    background-color: var(--terracota);
+    transform: translateY(-5px);
+    color: var(--dark-chocolate);
+}
 /*  Our Values   */
 .card {
-    width: 90%;
+    width: 100%;
     height: 95%;
     padding-bottom: 6px;
     background-color: var(--warm-cream);
@@ -2222,7 +2229,7 @@ select:focus-visible {
     box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
     transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
-.card-body h4 {
+.card-body h3 {
     font-weight: 600;
     color: var(--dark-chocolate);
 }
@@ -2363,7 +2370,7 @@ select:focus-visible {
                 rgba(53, 25, 15, 0.82),
                 rgba(53, 25, 15, 0.82)
             ),
-            url("../images/about/bakery_interior.jpg");
+            url("../images/about/bakery_interior.webp");
 
         background-size: cover;
         background-position: center;
