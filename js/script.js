@@ -299,7 +299,8 @@ document.addEventListener("DOMContentLoaded", function () {
             let errorMsg = formGroup.querySelector('.error-msg');
             field.removeAttribute("aria-invalid");
             field.classList.remove('error');
-            errorMsg.textContent="";
+            if(errorMsg)
+                errorMsg.textContent="";
         }
     }
     function showErrorMsg(field,selector,msg){    
@@ -308,7 +309,8 @@ document.addEventListener("DOMContentLoaded", function () {
             let errorMsg = formGroup.querySelector('.error-msg');
             field.setAttribute("aria-invalid", "true");
             field.classList.add('error');
-            errorMsg.textContent=msg;
+            if(errorMsg)
+                errorMsg.textContent=msg;
         }
     }
     /* ---------------------------------------------
@@ -418,7 +420,10 @@ document.addEventListener("DOMContentLoaded", function () {
         } else {
             resetError(noOfGuest,"div");
         }
-        if( eventDate.value.length <=0 || new Date(eventDate.value) < new Date()){
+        const today = new Date();
+        today.setHours(0, 0, 0, 0);
+        const selectedDate = new Date(eventDate.value + "T00:00:00");
+        if( !eventDate.value || selectedDate < today){
             showErrorMsg(eventDate,"div","Please enter a valid event date");
             isValid = false;
         } else {
