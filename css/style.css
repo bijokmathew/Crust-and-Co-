@@ -2211,11 +2211,32 @@ select:focus-visible {
 }
 
 
-.submit-btn a:hover {
-    background-color: var(--terracota);
-    transform: translateY(-5px);
-    color: var(--dark-chocolate);
+.discover-btn {
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    background: transparent;
 }
+
+.discover-btn a {
+    display: block;
+    width: 100%;
+    padding: 8px 12px;
+    box-sizing: border-box;
+    border-radius: 8px;
+    background: var(--chestnut);
+    color: var(--warm-cream);
+    text-decoration: none;
+    line-height: 1.4;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.discover-btn a:hover {
+    background: var(--terracota);
+    color: var(--dark-chocolate);
+    transform: translateY(-3px);
+}
+
 /*  Our Values   */
 .card {
     width: 100%;
@@ -2319,6 +2340,7 @@ select:focus-visible {
     border-radius: 8px;
     background-color: var(--chestnut);
     color: #ffffff;
+    transition: background-color 0.3s ease, transform 0.3s ease;
     
 }
 .error {
