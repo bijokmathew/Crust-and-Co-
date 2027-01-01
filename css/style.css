@@ -2250,7 +2250,7 @@ select:focus-visible {
             rgba(53, 25, 15, 0.83) 55%,
             rgba(53, 25, 15, 0.70) 75%,
             rgba(53, 25, 15, 0.15) 80%),
-        url("../images/contact/shelf.jpg");
+        url("../images/contact/shelf.webp");
     background-size: cover;
     background-position: right center;
     background-repeat: no-repeat;
@@ -2405,7 +2405,7 @@ select:focus-visible {
                 rgba(53, 25, 15, 0.82),
                 rgba(53, 25, 15, 0.82)
             ),
-            url("../images/contact/shelf.jpg");
+            url("../images/contact/shelf.webp");
 
         background-size: cover;
         background-position: center;
